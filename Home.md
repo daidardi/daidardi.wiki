@@ -3,6 +3,9 @@
  |--------|---|
  | ![](https://www.dropbox.com/s/5umdlqvwsgaxk8v/facebook-color.png?raw=1)|  |
  | ![](https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1) |  |
+ |  | |
+ |  | |
+ |  | |
  | ![](https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1) |  |
  | ![](https://www.dropbox.com/s/pyn6koidsd648j9/parler50.PNG?raw=1)|  |
  | ![](https://www.dropbox.com/s/tqdosbs1y83sofx/vk50.PNG?raw=1)|  |
