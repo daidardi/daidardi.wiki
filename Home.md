@@ -6,4 +6,4 @@
  |  |  |
  |  |  |
  |  |  |
- |  |  |
+ | ![](https://www.dropbox.com/s/6xhegd3nes218ya/tiktok-color.png?raw=1) |  |
