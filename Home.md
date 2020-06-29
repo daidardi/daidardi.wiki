@@ -9,5 +9,5 @@
  | ![](https://www.dropbox.com/s/fhoom9vf4tp8nqz/routinehub50.PNG?raw=1) RoutineHub | [@daidardi](https://routinehub.co/user/daidardi) |
  | ![](https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1) Telegram | [@daidardi](https://t.me/daidardi) |
  | ![](https://www.dropbox.com/s/pyn6koidsd648j9/parler50.PNG?raw=1) Parler | [@daidardi]() |
- | ![](https://www.dropbox.com/s/tqdosbs1y83sofx/vk50.PNG?raw=1) Vk | [](https://vk.com/wall206586787_3) |
- | ![](https://www.dropbox.com/s/6xhegd3nes218ya/tiktok-color.png?raw=1) TikTok | [NOME LINK](LINK) |
+ | ![](https://www.dropbox.com/s/tqdosbs1y83sofx/vk50.PNG?raw=1) Vk | [daidardi](http://vk.com/daidardi) |
+ | ![](https://www.dropbox.com/s/6xhegd3nes218ya/tiktok-color.png?raw=1) TikTok | [@daidardi](https://vm.tiktok.com/JdPkmoU/) |
