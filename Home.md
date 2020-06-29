@@ -1,8 +1,8 @@
 # Profiles..
 | SITE | LINK |
  |--------|---|
- | ![](https://www.dropbox.com/s/5umdlqvwsgaxk8v/facebook-color.png?raw=1) Facebook | [NOME LINK](LINK) |
- | ![](https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1) Twitter | [NOME LINK](LINK) |
+ | ![](https://www.dropbox.com/s/5umdlqvwsgaxk8v/facebook-color.png?raw=1) Facebook | [antonio.dingiandi](https://www.facebook.com/antonio.dingiandi) |
+ | ![](https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1) Twitter | [@A_DIngiandi](https://mobile.twitter.com/a_dingiandi) |
  | ![](https://www.dropbox.com/s/xy8vss56rypg76h/instagram50.PNG?raw=1) Instagram| [NOME LINK](LINK) |
  | ![](https://www.dropbox.com/s/lyh664c24v3i5nt/reddit50.PNG?raw=1) Reddit | [u/daidardi](https://www.reddit.com/u/daidardi/?utm_source=share&utm_medium=ios_app&utm_name=iossmf) |
  | ![](https://www.dropbox.com/s/5xzeyrksco1qskh/github50.PNG?raw=1) GitHub | [daidardi](https://github.com/daidardi) |
