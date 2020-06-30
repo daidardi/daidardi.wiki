@@ -1,25 +1,3 @@
-<meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<style>
-body {
-  font-family: system-ui
-}
-a {
-  color: #007AFF
-}
-img {
-  max-width: 100%;
-  height: auto
-}
-@media (prefers-color-scheme: dark) {
-  body {
-    background: #000;
-    color: #fff
-  }
-  a {
-    color: #0B84FF
-  }
-}
-</style>
 <p><img src="https://i.imgur.com/mdvKZvS.png" alt="" /> <br/><br />
 <img src="https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1" alt="" /> <strong>eMail</strong> <a href="mailto:bebop.a@hotmail.it">Send Mail</a><br/><br />
 <img src="https://www.dropbox.com/s/sxutt28h7hqv6j1/WhatsappBusiness50.png?raw=1" alt="" /> <strong>WhatsAppBusiness</strong> <a href="https://wa.me/393294059409">Send Text</a> <br/><br />
