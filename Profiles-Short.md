@@ -1,0 +1,8 @@
+![](https://i.imgur.com/mdvKZvS.png)
+| SITE | User Link |
+ |--------|---|
+ | ![](https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1) **Twitter** | [@A_DIngiandi](https://mobile.twitter.com/a_dingiandi) |
+ | ![](https://www.dropbox.com/s/lyh664c24v3i5nt/reddit50.PNG?raw=1) **Reddit** | [u/daidardi](https://www.reddit.com/u/daidardi/?utm_source=share&utm_medium=ios_app&utm_name=iossmf) |
+ | ![](https://www.dropbox.com/s/5xzeyrksco1qskh/github50.PNG?raw=1) **GitHub** | [daidardi](https://github.com/daidardi) |
+ | ![](https://www.dropbox.com/s/fhoom9vf4tp8nqz/routinehub50.PNG?raw=1) **RoutineHub** | [@daidardi](https://routinehub.co/user/daidardi) |
+ | ![](https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1) **Telegram** | [@daidardi](https://t.me/daidardi) |
