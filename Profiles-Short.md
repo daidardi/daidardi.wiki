@@ -6,4 +6,4 @@
  | ![](https://www.dropbox.com/s/5xzeyrksco1qskh/github50.PNG?raw=1) **GitHub** | [daidardi](https://github.com/daidardi) |
  | ![](https://www.dropbox.com/s/fhoom9vf4tp8nqz/routinehub50.PNG?raw=1) **RoutineHub** | [@daidardi](https://routinehub.co/user/daidardi) |
  | ![](https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1) **Telegram** | [@daidardi](https://t.me/daidardi) |
- | ![](https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1) **eMail** |  |
+ | ![](https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1) **eMail** | [Send Mail](mailto:bebop.a@hotmail.it) |
