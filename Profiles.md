@@ -14,3 +14,4 @@
  | ![](https://www.dropbox.com/s/tqdosbs1y83sofx/vk50.PNG?raw=1) **Vk** | [daidardi](http://vk.com/daidardi) |
  | ![](https://www.dropbox.com/s/6xhegd3nes218ya/tiktok-color.png?raw=1) **TikTok** | [@daidardi](https://vm.tiktok.com/JdPkmoU/) |
  | ![](https://www.dropbox.com/s/dhibqq0mp7l63kl/tumblr50.PNG?raw=1) **Tumblr** | [daidardi](https://daidardi.tumblr.com/)|
+| ![] | ![](https://www.dropbox.com/s/njgy9pzqdwi266o/disqus50.png?raw=1) **Disqus** | [daidardi](https://disqus.com/by/daidardi/) |
