@@ -6,4 +6,5 @@
 <strong>Reddit u/daidardi</strong></a> <br/><br/>
 <img src="https://www.dropbox.com/s/5xzeyrksco1qskh/github50.PNG?raw=1" alt="" /> <a href="https://github.com/daidardi"> <strong>GitHub daidardi</strong></a> <br/><br/>
 <img src="https://www.dropbox.com/s/fhoom9vf4tp8nqz/routinehub50.PNG?raw=1" alt="" /><a href="https://routinehub.co/user/daidardi"> <strong>RoutineHub @daidardi</strong></a> <br/><br/>
-<img src="https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1" alt="" /><a href="https://t.me/daidardi"> <strong>Telegram @daidardi</strong></a></p>
+<img src="https://www.dropbox.com/s/cy544vagth701cj/telegram50.PNG?raw=1" alt="" /><a href="https://t.me/daidardi"> <strong>Telegram @daidardi</strong></a></p> <br/><br/>
+<img src="https://www.dropbox.com/s/njgy9pzqdwi266o/disqus50.png?raw=1" alt="" /><a href="https://disqus.com/by/daidardi"> <strong>Disqus daidardi</strong></a></p> <br/><br/>
