@@ -7,7 +7,7 @@
 <!--- ◙🔴 TWITTER-->
 <img src="https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1" alt="" /><a href="https://mobile.twitter.com/a_dingiandi"><strong>Twitter @A_DIngiandi</strong></a> <br/>
 <!--- ◙🔴 INSTAGRAM-->
-<img src="https://www.dropbox.com/s/dszd0kf497zh2kw/twitter-color.png?raw=1" alt="" /><a href="https://mobile.twitter.com/a_dingiandi"><strong>Twitter @A_DIngiandi</strong></a> <br/>
+<img src="https://www.dropbox.com/s/xy8vss56rypg76h/instagram50.PNG?raw=1" alt="" /><a href="https://instagram.com/daidardi"><strong>Instagram @daidardi</strong></a> <br/>
 <!--- ◙🔴 PARLER -->
 <img src="https://www.dropbox.com/s/pyn6koidsd648j9/parler50.PNG?raw=1" alt="" /><a href="https://parler.com/profile/daidardi/posts"><strong>Parler @daidardi</strong></a><br/>
 <!--- ◙🔴 REDDIT -->
