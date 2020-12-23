@@ -1,5 +1,8 @@
 <!--- ◙🔴 @daidardi banner-->
 <p><img src="https://i.imgur.com/mdvKZvS.png" alt="" /><br/>
+
+<!--- ◙🔴 AllMyLinks-->
+<img src="https://www.dropbox.com/s/4hlklosn69uk0gz/-AllMyLinks32.png?raw=1" alt="" /><a href="https://my.bio/daidardi"><strong>All My Links</strong></a><br/>
 <!--- ◙🔴 MAIL-->
 <img src="https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1" alt="" /><a href="mailto:bebop.a@hotmail.it"><strong>eMail</strong></a><br/>
 <!--- ◙🔴 WHATSAPP BUSINESS -->
