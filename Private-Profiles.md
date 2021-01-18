@@ -18,6 +18,8 @@
 <img src="https://www.dropbox.com/s/lkg9oyuhmr9687e/-Gab50.png?raw=1" alt="" /><a href="https://gab.com/daidardi"><strong>Gab @daidardi</strong></a><br/>
 <!--- ◙🔴 VK -->
 <img src="https://www.dropbox.com/s/tqdosbs1y83sofx/vk50.PNG?raw=1" alt="" /><a href="http://vk.com/daidardi"><strong>VK daidardi</strong></a><br/>
+<!--- ◙🔴 MINDS -->
+<img src="https://www.dropbox.com/s/ybvaqrbo9nfimhc/-Minds50.png?raw=1" alt="" /><a href="https://www.minds.com/daidardi"><strong>Minds daidardi</strong></a><br/>
 <!--- ◙🔴 REDDIT -->
 <img src="https://www.dropbox.com/s/lyh664c24v3i5nt/reddit50.PNG?raw=1" alt="" /> <a href="https://www.reddit.com/u/daidardi/?utm_source=share&amp;utm_medium=ios_app&amp;utm_name=iossmf"> <strong>Reddit u/daidardi</strong></a><br/>
 <!--- ◙🔴 GITHUB-->
