@@ -2,7 +2,7 @@
 <p><img src="https://i.imgur.com/mdvKZvS.png" alt="" /><br/>
 
 <!--- ◙🔴 AllMyLinks-->
-<img src="https://www.dropbox.com/s/4hlklosn69uk0gz/-AllMyLinks32.png?raw=1" alt="" /><a href="https://my.bio/daidardi"><strong>All My Links</strong></a><br/>
+<img src="https://www.dropbox.com/s/bh1uc3sq18s60d2/-AllMyLinks50.png?raw=1" alt="" /><a href="https://my.bio/daidardi"><strong>All My Links</strong></a><br/>
 <!--- ◙🔴 MAIL-->
 <img src="https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1" alt="" /><a href="mailto:bebop.a@hotmail.it"><strong>eMail</strong></a><br/>
 <!--- ◙🔴 WHATSAPP BUSINESS -->
@@ -13,6 +13,8 @@
 <img src="https://www.dropbox.com/s/xy8vss56rypg76h/instagram50.PNG?raw=1" alt="" /><a href="https://instagram.com/daidardi"><strong>Instagram @daidardi</strong></a> <br/>
 <!--- ◙🔴 PARLER -->
 <img src="https://www.dropbox.com/s/pyn6koidsd648j9/parler50.PNG?raw=1" alt="" /><a href="https://parler.com/profile/daidardi/posts"><strong>Parler @daidardi</strong></a><br/>
+<!--- ◙🔴 GAB -->
+<img src="https://www.dropbox.com/s/lkg9oyuhmr9687e/-Gab50.png?raw=1" alt="" /><a href="https://gab.com/daidardi"><strong>Gab @daidardi</strong></a><br/>
 <!--- ◙🔴 REDDIT -->
 <img src="https://www.dropbox.com/s/lyh664c24v3i5nt/reddit50.PNG?raw=1" alt="" /> <a href="https://www.reddit.com/u/daidardi/?utm_source=share&amp;utm_medium=ios_app&amp;utm_name=iossmf"> <strong>Reddit u/daidardi</strong></a><br/>
 <!--- ◙🔴 GITHUB-->
