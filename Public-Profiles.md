@@ -5,6 +5,8 @@
 <img src="https://www.dropbox.com/s/bh1uc3sq18s60d2/-AllMyLinks50.png?raw=1" alt="" /><a href="https://my.bio/daidardi"><strong>All My Links</strong></a><br/>
 <!--- ◙🔴 MAIL-->
 <img src="https://www.dropbox.com/s/duayor3c2reo850/email50.png?raw=1" alt="" /><a href="mailto:bebop.a@hotmail.it"><strong>eMail</strong></a><br/>
+<!--- ◙🔴 LinkedIn-->
+<img src="https://www.dropbox.com/s/jpf91nw7trwyx5d/LinkedIn50.png?raw=1" alt="" /><a href="http://linkedin.com/in/antoniodingiandi"><strong>LinkedIn</strong></a><br/>
 <!--- ◙🔴 WHATSAPP BUSINESS -->
 <img src="https://www.dropbox.com/s/sxutt28h7hqv6j1/WhatsappBusiness50.png?raw=1" alt="" /><a href="https://wa.me/393294059409"><strong>WhatsAppBusiness</strong></a> <br/>
 <!--- ◙🔴 TWITTER-->
