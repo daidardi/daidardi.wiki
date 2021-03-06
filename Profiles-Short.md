@@ -1,6 +1,3 @@
-<!--- ◙🔴 LinkedIn-->
-<img src="https://www.dropbox.com/s/jpf91nw7trwyx5d/LinkedIn50.png?raw=1" alt="" /><a href="http://linkedin.com/in/antoniodingiandi"><strong>LinkedIn</strong></a><br/>
-
 ![](https://i.imgur.com/mdvKZvS.png)
 | SITE | User Link |
  |--------|---|
